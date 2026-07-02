@@ -1,0 +1,81 @@
+.azaan-card {
+  background-color: rgba(28, 28, 32, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 22px;
+  padding: 18px 20px;
+}
+
+/* While the card is being dragged. No box-shadow here: St paints shadows
+   outside the actor's damage region, so a moving shadow leaves smears. */
+.azaan-dragging {
+  border: 1px solid rgba(90, 200, 250, 0.9);
+}
+
+.azaan-header {
+  spacing: 8px;
+}
+
+.azaan-loc {
+  color: rgba(235, 235, 245, 0.6);
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.azaan-grip {
+  color: rgba(235, 235, 245, 0.30);
+  font-size: 14px;
+}
+
+.azaan-grip:hover {
+  color: rgba(235, 235, 245, 0.9);
+}
+
+.azaan-hero-name {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: bold;
+  padding-top: 6px;
+}
+
+.azaan-hero-sub {
+  color: #5ac8fa;
+  font-size: 13px;
+  padding-bottom: 6px;
+}
+
+.azaan-sep {
+  background-color: rgba(255, 255, 255, 0.10);
+  height: 1px;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+.azaan-list {
+  spacing: 6px;
+}
+
+.azaan-row {
+  spacing: 10px;
+}
+
+.azaan-row .azaan-name {
+  color: rgba(235, 235, 245, 0.85);
+  font-size: 13px;
+}
+
+.azaan-row .azaan-time {
+  color: rgba(235, 235, 245, 0.85);
+  font-size: 13px;
+}
+
+.azaan-row-current .azaan-name,
+.azaan-row-current .azaan-time {
+  color: #30d158;
+  font-weight: bold;
+}
+
+.azaan-foot {
+  color: rgba(235, 235, 245, 0.45);
+  font-size: 11px;
+  padding-top: 6px;
+}

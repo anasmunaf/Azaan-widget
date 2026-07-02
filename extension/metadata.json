@@ -1,0 +1,8 @@
+{
+  "uuid": "azaan-widget@anasmunaf.github.io",
+  "name": "Azaan Widget",
+  "description": "A macOS-style Islamic prayer-times widget embedded in the GNOME desktop. Behaves like a desktop icon: sits on the wallpaper below your windows, slides with workspace switches, never appears in the overview or alt-tab, and can be repositioned with a plain drag. Prayer data from the azaan CLI.",
+  "shell-version": ["45", "46", "47", "48"],
+  "version": 5,
+  "url": "https://github.com/anasmunaf/azaan-widget"
+}

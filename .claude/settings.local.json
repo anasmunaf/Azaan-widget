@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//usr/lib/gnome-shell/**)",
+      "Read(//usr/**)",
+      "Bash(gresource list *)",
+      "Bash(gresource extract *)"
+    ]
+  }
+}

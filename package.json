@@ -1,0 +1,52 @@
+{
+  "name": "azaan-widget",
+  "version": "1.0.0",
+  "description": "A macOS-style desktop widget for Linux (GNOME) that shows Islamic prayer times on your wallpaper. Powered by the azaan CLI.",
+  "keywords": [
+    "azaan",
+    "adhan",
+    "prayer-times",
+    "salah",
+    "namaz",
+    "islam",
+    "widget",
+    "desktop-widget",
+    "gnome",
+    "linux",
+    "gtk"
+  ],
+  "homepage": "https://github.com/anasmunaf/azaan-widget#readme",
+  "bugs": {
+    "url": "https://github.com/anasmunaf/azaan-widget/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anasmunaf/azaan-widget.git"
+  },
+  "license": "MIT",
+  "author": "anasmunaf (https://github.com/anasmunaf)",
+  "type": "commonjs",
+  "bin": {
+    "azaan-widget": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "extension/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/cli.js start",
+    "doctor": "node bin/cli.js doctor"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "os": [
+    "linux"
+  ],
+  "dependencies": {
+    "azaan": "^1.1.0"
+  }
+}
