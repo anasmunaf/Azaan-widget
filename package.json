@@ -1,6 +1,6 @@
 {
   "name": "azaan-widget",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "A macOS-style desktop widget for Linux (GNOME) that shows Islamic prayer times on your wallpaper. Powered by the azaan CLI.",
   "keywords": [
     "azaan",
